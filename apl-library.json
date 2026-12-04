@@ -1,0 +1,20 @@
+{
+  "name": "flask_bcrypt",
+  "package": "Flask-Bcrypt",
+  "version": "1.0.0",
+  "title": "مكتبة flask_bcrypt — مكتبة flask_bcrypt للغة APL للغة APL",
+  "description": "مكتبة flask_bcrypt للغة APL. كلمات عربية للغة APL تلف حزمة flask_bcrypt.",
+  "entry": "flask_bcrypt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Flask-Bcrypt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flask_bcrypt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flask_bcrypt"
+}
